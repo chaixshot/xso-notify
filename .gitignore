@@ -1,0 +1,34 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+[Dd]ebug/
+[Rr]elease/
+[Xx]64/
+[Xx]86/
+
+# Visual Studio / IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+*.filters
+
+# Compiled & temporary files
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.log
+*.tlog
+_deps/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
